@@ -187,9 +187,68 @@ h1,h2,h3,.brand,.logo{font-family:"Space Grotesk",system-ui,sans-serif}
 section{padding:36px 0}
 .pair{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:26px}
 .books2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-</style></head><body>
+</style><style id="kv-hero-css">
+.kv-hero{--g:#3ddc97;--p:#ff4d8d;--y:#ffd23f;--ink:#f6f4ee;position:relative;isolation:isolate;overflow:hidden;background:#07070b;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border-bottom:1px solid #ffffff17}
+.kv-hero *{box-sizing:border-box}
+.kv-bg,.kv-bg:before,.kv-bg:after{content:"";position:absolute;inset:0;pointer-events:none}
+.kv-bg{z-index:-1;overflow:hidden}
+.kv-bg:before{inset:-20%;background:radial-gradient(closest-side at 22% 22%,#3ddc9740,transparent),radial-gradient(closest-side at 80% 35%,#ff4d8d55,transparent),radial-gradient(closest-side at 55% 85%,#ffd23f30,transparent);animation:kv-aurora 14s ease-in-out infinite alternate}
+.kv-bg:after{background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/44px 44px;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 80%)}
+.kv-wrap{width:min(1180px,100% - 36px);margin:auto;display:grid;gap:44px;padding:32px 0 48px}
+.kv-wrap>*{min-width:0}
+.kv-eyebrow{margin:0;font:700 .7rem/1.7 ui-monospace,"Roboto Mono",Menlo,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.kv-eyebrow:before{content:"";display:block;width:56px;height:3px;margin-bottom:12px;background:linear-gradient(90deg,#009b3a 33%,#ffd23f 33% 66%,#e5383b 66%)}
+.kv-hero .kv-title{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:clamp(3rem,14.5vw,4.6rem);font-weight:900;line-height:.92;letter-spacing:-.055em;margin:18px 0 20px;text-transform:uppercase}
+.kv-title span{display:block}
+.kv-title b{display:block;width:fit-content;padding-right:.08em;background:linear-gradient(95deg,var(--g),var(--y));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 20px #3ddc9759)}
+.kv-title b.kv-pink{background-image:linear-gradient(95deg,var(--p),var(--y));filter:drop-shadow(0 0 20px #ff4d8d66)}
+.kv-hero .kv-copy{margin:0;max-width:34em;font-size:clamp(1rem,1.5vw,1.14rem);line-height:1.65;color:#dcdbe4}
+.kv-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.kv-btn{flex:1 1 100%;display:inline-flex;justify-content:center;align-items:center;min-height:54px;padding:0 26px;border-radius:14px;font-size:.86rem;font-weight:900;letter-spacing:.05em;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.kv-hero .kv-primary{color:#14110a;background:linear-gradient(180deg,#ffe476,#ffc61a);box-shadow:inset 0 1px 0 #fff9,0 8px 30px #ffd23f4d}
+.kv-hero .kv-secondary{color:var(--ink);background:#ffffff0d;border:1px solid #3ddc9799;box-shadow:inset 0 1px 0 #ffffff26}
+.kv-btn:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 #ffffff59,0 14px 36px #ff4d8d4d}
+.kv-btn:focus-visible,.kv-card:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.kv-stage{position:relative;width:100%;max-width:470px;aspect-ratio:1/1.08;margin:auto;perspective:1000px}
+.kv-stack{position:absolute;inset:0;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .25s ease-out}
+.kv-card{position:absolute;display:block;width:56%;padding:7px 7px 0;border-radius:20px;background:linear-gradient(#15151cd9,#15151cd9) padding-box,linear-gradient(140deg,var(--g),#ffffff26 40%,var(--p)) border-box;border:1px solid transparent;box-shadow:0 24px 50px #000a;color:var(--ink);text-decoration:none;transition:translate .25s,box-shadow .25s}
+.kv-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#0c1323}
+.kv-card span{display:flex;justify-content:space-between;gap:6px;padding:11px 6px;font:700 .66rem/1.2 ui-monospace,"Roboto Mono",Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+.kv-card span:after{content:"↗";color:var(--y)}
+.kv-card:hover,.kv-card:focus-visible{z-index:4;translate:0 -8px;box-shadow:0 30px 60px #000c,0 0 40px #ff4d8d59}
+.kv-art{left:0;top:0;rotate:-8deg}
+.kv-book{right:0;top:7%;rotate:8deg}
+.kv-art,.kv-book{padding:0 7px 7px}
+.kv-art span,.kv-book span{margin:0}
+.kv-art img,.kv-book img{margin:0}
+.kv-book img{object-fit:contain}
+.kv-wear{left:17%;bottom:0;width:66%;z-index:2;box-shadow:0 30px 60px #000c,0 0 60px #3ddc9740}
+@keyframes kv-aurora{to{transform:translate3d(4%,-3%,0) scale(1.08)}}
+@media(min-width:900px){
+.kv-wrap{grid-template-columns:1.08fr .92fr;align-items:center;gap:40px;padding:72px 0 80px}
+.kv-hero .kv-title{font-size:clamp(4rem,7.4vw,6.6rem)}
+.kv-btn{flex:0 0 auto}
+}
+@media(prefers-reduced-motion:reduce){.kv-bg:before{animation:none}.kv-btn,.kv-card,.kv-stack{transition:none}.kv-btn:hover{transform:none}.kv-card:hover,.kv-card:focus-visible{translate:none}}
+</style>
+</head><body>
 <a class="skip" href="#main">Skip to content</a><div class="topbar"></div><header class="header"><div class="container nav"><a class="brand" href="index.html">KOOL <span>VYBZ</span><small>ART &amp; PUBLISHING</small></a><button class="menu" aria-controls="navlinks" aria-expanded="false" aria-label="Open navigation">☰ Menu</button><nav id="navlinks" class="navlinks"><a href="index.html" aria-current=page>Home</a><a href="shop.html">Streetwear</a><a href="characters.html">Characters</a><a href="books.html">Books</a><a href="kids-books.html">Kids Books</a><a href="apps.html">Free & Apps</a></nav></div></header>
-<main id="main"><div id="home" class="hero"><div class="container hero-inner"><div><div class="eyebrow">Creative designs. Original stories. Island inspiration.</div><h1>WEAR THE <em>VYBZ.</em><br>LIVE <strong>CREATIVE.</strong></h1><p>Bold streetwear. Original art. Books with something to say. Welcome to KOOL Vybz — where Caribbean creativity meets a world of possibilities.</p><div class="buttons"><a class="btn" href="shop.html">SHOP STREETWEAR →</a><a class="btn secondary" href="books.html">EXPLORE BOOKS →</a></div></div><div class="hero-art"><img fetchpriority="high" decoding="async" src="https://jenksrw-droid.github.io/kool-vybz-website-preview/assets/signature-tee.webp" alt="KOOL Vybz graphic T-shirt showcase"><div class="stamp">ORIGINAL VYBZ ✦</div></div></div></div>
+<main id="main"><section id="home" class="kv-hero" aria-labelledby="kv-title">
+<div class="kv-bg" aria-hidden="true"></div>
+<div class="kv-wrap">
+<div>
+<p class="kv-eyebrow">Creative designs. Original stories. Island inspiration.</p>
+<h1 id="kv-title" class="kv-title"><span>Wear the</span> <b>Vybz.</b> <span>Live</span> <b class="kv-pink">Creative.</b></h1>
+<p class="kv-copy">Bold streetwear. Original art. Books with something to say. Welcome to KOOL Vybz — where Caribbean creativity meets a world of possibilities.</p>
+<div class="kv-ctas"><a class="kv-btn kv-primary" href="shop.html">SHOP STREETWEAR →</a><a class="kv-btn kv-secondary" href="books.html">EXPLORE BOOKS →</a></div>
+</div>
+<div class="kv-stage"><div class="kv-stack">
+<a class="kv-card kv-art" href="characters.html"><span>Original Art</span><img src="./assets/doggy.webp" width="1000" height="1000" alt="Doggy character artwork"></a>
+<a class="kv-card kv-book" href="books.html"><span>Publishing</span><img src="./assets/dancehall-book.webp" width="751" height="1200" alt="The Chronicles of Jamaican Dancehall cover"></a>
+<a class="kv-card kv-wear" href="shop.html"><img src="./assets/signature-tee.webp" width="1000" height="1000" alt="KOOL VYBZ graphic T-shirt" fetchpriority="high"><span>Streetwear</span></a>
+</div></div>
+</div>
+</section>
 <section><div class="container"><div class="tiles"><a href="shop.html"><img loading="lazy" src="https://jenksrw-droid.github.io/kool-vybz-website-preview/assets/dj-graffiti-streetwear.webp" alt="">Streetwear →</a><a href="characters.html"><img loading="lazy" src="https://jenksrw-droid.github.io/kool-vybz-website-preview/assets/doggy.webp" alt="">Characters →</a><a href="books.html"><img loading="lazy" src="https://jenksrw-droid.github.io/kool-vybz-website-preview/assets/dancehall-book.webp" alt="">Books →</a><a href="kids-books.html"><img loading="lazy" src="https://jenksrw-droid.github.io/kool-vybz-website-preview/assets/magical-animal-friends.webp" alt="">Kids Books →</a></div><div class="pair"><a class="btn" href="apps.html">FREE STUFF &amp; APPS →</a></div></div></section><section><div class="container"><div class="pair"><a class="btn secondary" href="https://www.teepublic.com/lic/yh1WjxgIZEA">TeePublic ↗</a><a class="btn secondary" href="https://digitalbob60.redbubble.com">Redbubble ↗</a><a class="btn secondary" href="https://www.amazon.com/author/robertjenkinson">Amazon ↗</a><a class="btn secondary" href="https://payhip.com/Staticknowledge">Payhip ↗</a><a class="btn secondary" href="https://jenksrowan.gumroad.com/l/mbfoeo">Gumroad ↗</a></div></div></section></main><button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top of page" hidden>↑ TOP</button><footer class="footer"><div class="container footer-inner"><div><a class="brand" href="index.html">KOOL <span>VYBZ</span><small>ART &amp; PUBLISHING</small></a><p>Creative Designs. Original Stories. Island Inspiration.</p></div><div><p>© <span id="year"></span> KOOL Vybz. All rights reserved.</p><p><a href="https://www.amazon.com/author/robertjenkinson" target="_blank" rel="noopener noreferrer">Amazon Author Page</a></p></div></div></footer><script>
 document.getElementById('year').textContent=new Date().getFullYear();
 const menu=document.querySelector('.menu');const nav=document.querySelector('.navlinks');
@@ -203,4 +262,17 @@ const updateTopButton=()=>{topButton.hidden=window.scrollY<450};
 window.addEventListener('scroll',updateTopButton,{passive:true});updateTopButton();
 topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(item=>{item.classList.remove('active');item.setAttribute('aria-pressed','false')});button.classList.add('active');button.setAttribute('aria-pressed','true');const selected=button.dataset.filter;document.querySelectorAll('.product').forEach(card=>card.hidden=selected!=='all'&&card.dataset.category!==selected)}));
-</script></body></html>
+</script><script>
+(function(){
+  var stage=document.querySelector('.kv-stage');
+  if(!stage||!matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches)return;
+  var stack=stage.firstElementChild;
+  stage.addEventListener('pointermove',function(e){
+    var r=stage.getBoundingClientRect();
+    stack.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*10+'deg');
+    stack.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*10+'deg');
+  });
+  stage.addEventListener('pointerleave',function(){stack.style.removeProperty('--rx');stack.style.removeProperty('--ry');});
+})();
+</script>
+</body></html>
