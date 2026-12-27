@@ -202,4 +202,4 @@ const updateTopButton=()=>{topButton.hidden=window.scrollY<450};
 window.addEventListener('scroll',updateTopButton,{passive:true});updateTopButton();
 topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));
 document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(item=>{item.classList.remove('active');item.setAttribute('aria-pressed','false')});button.classList.add('active');button.setAttribute('aria-pressed','true');const selected=button.dataset.filter;document.querySelectorAll('.product').forEach(card=>card.hidden=selected!=='all'&&card.dataset.category!==selected)}));
-</script></body></html>
+</script><script src="./assets/photo-viewer.js"></script></body></html>
